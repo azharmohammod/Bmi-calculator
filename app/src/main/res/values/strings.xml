@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="subtitle">Know your Body Mass Index</string>
+
+    <!-- Unit selection -->
+    <string name="label_unit_system">UNIT SYSTEM</string>
+    <string name="unit_metric">Metric (kg / cm)</string>
+    <string name="unit_imperial">Imperial (lbs / in)</string>
+
+    <!-- Height -->
+    <string name="label_height_cm">HEIGHT (CM)</string>
+    <string name="label_height_in">HEIGHT (INCHES)</string>
+    <string name="hint_height_cm">e.g. 175</string>
+    <string name="hint_height_in">e.g. 69</string>
+
+    <!-- Weight -->
+    <string name="label_weight_kg">WEIGHT (KG)</string>
+    <string name="label_weight_lbs">WEIGHT (LBS)</string>
+    <string name="hint_weight_kg">e.g. 70</string>
+    <string name="hint_weight_lbs">e.g. 154</string>
+
+    <!-- Button -->
+    <string name="button_calculate">CALCULATE BMI</string>
+
+    <!-- Result -->
+    <string name="result_label">YOUR BMI</string>
+
+    <!-- Categories -->
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal Weight</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obesity</string>
+
+    <!-- Descriptions -->
+    <string name="desc_underweight">Your BMI is below the healthy range. Consider consulting a nutritionist for guidance.</string>
+    <string name="desc_normal">Great job! Your BMI is within the healthy range. Keep maintaining your lifestyle.</string>
+    <string name="desc_overweight">Your BMI is slightly above the healthy range. Regular exercise and a balanced diet can help.</string>
+    <string name="desc_obese">Your BMI indicates obesity. We recommend speaking with a healthcare professional.</string>
+
+    <!-- Reference table -->
+    <string name="reference_title">BMI CATEGORIES</string>
+    <string name="range_underweight">&lt; 18.5</string>
+    <string name="range_normal">18.5 – 24.9</string>
+    <string name="range_overweight">25.0 – 29.9</string>
+    <string name="range_obese">≥ 30.0</string>
+
+    <!-- Errors -->
+    <string name="error_empty_height">Please enter your height</string>
+    <string name="error_empty_weight">Please enter your weight</string>
+    <string name="error_invalid_number">Please enter valid numbers</string>
+    <string name="error_invalid_range">Please enter values within a realistic human range</string>
+</resources>

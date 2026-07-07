@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / primary -->
+    <color name="primary">#5C6BC0</color>
+    <color name="primary_dark">#3949AB</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Surfaces -->
+    <color name="background">#F0F2FF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- BMI category card backgrounds -->
+    <color name="bmi_underweight">#42A5F5</color>  <!-- blue  -->
+    <color name="bmi_normal">#66BB6A</color>         <!-- green -->
+    <color name="bmi_overweight">#FFA726</color>     <!-- amber -->
+    <color name="bmi_obese">#EF5350</color>          <!-- red   -->
+
+    <!-- Dot indicators in reference table -->
+    <color name="dot_underweight">#42A5F5</color>
+    <color name="dot_normal">#66BB6A</color>
+    <color name="dot_overweight">#FFA726</color>
+    <color name="dot_obese">#EF5350</color>
+
+    <!-- Radio / input accent -->
+    <color name="radio_selected_bg">#5C6BC0</color>
+    <color name="radio_unselected_bg">#EEF0FF</color>
+    <color name="input_border">#D1D5DB</color>
+    <color name="input_bg">#F9FAFB</color>
+</resources>

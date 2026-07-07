@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108"
+    android:tint="#FFFFFF">
+    <!-- Simple person icon representing BMI -->
+    <!-- Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 a10,10 0 1,0 0.001,0 Z" />
+    <!-- Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,44 Q54,52 64,44 L68,70 L58,70 L56,58 L54,70 L50,70 L52,58 L50,70 L40,70 Z" />
+    <!-- Scale bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,78 L74,78 L74,82 L34,82 Z" />
+</vector>
